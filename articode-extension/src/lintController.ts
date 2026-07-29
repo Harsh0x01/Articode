@@ -59,7 +59,7 @@ export class LintController {
       }
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
-      console.error(`Articode lint failed: ${msg}`);
+      vscode.window.showErrorMessage(`Articode lint failed: ${msg}`);
     }
   }
 

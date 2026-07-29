@@ -10,10 +10,16 @@ export function registerCommands(
   context.subscriptions.push(
     vscode.commands.registerCommand("articode.lint", async () => {
       const editor = vscode.window.activeTextEditor;
-      if (editor && editor.document.languageId === "markdown") {
-        await lintController.lintDocument(editor.document, true);
-        vscode.window.showInformationMessage("Articode: Lint complete");
+      if (!editor) {
+        vscode.window.showWarningMessage("Open a file first.");
+        return;
       }
+      if (editor.document.languageId !== "markdown") {
+        vscode.window.showWarningMessage("Articode only works with Markdown files. Open a .md file.");
+        return;
+      }
+      await lintController.lintDocument(editor.document, true);
+      vscode.window.showInformationMessage("Articode: Lint complete");
     }),
 
     vscode.commands.registerCommand("articode.fix", async () => {
