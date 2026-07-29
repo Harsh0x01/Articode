@@ -5,6 +5,10 @@
   "version": "1.0.0",
   "publisher": "articode",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Harsh0x01/Articode.git"
+  },
   "engines": {
     "vscode": "^1.93.0"
   },
