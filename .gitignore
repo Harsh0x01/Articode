@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+out/
+dist/
+
+# VS Code
+.vscode/
+*.vsix
+
+# Articode
+~/.articode/
+
+# OS
+.DS_Store
+Thumbs.db

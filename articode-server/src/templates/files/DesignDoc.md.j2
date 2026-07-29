@@ -1,0 +1,44 @@
+# Design Doc: {{ context.title | default("Untitled Design") }}
+
+- **Status:** Draft
+- **Author:** {{ context.author | default("Unknown") }}
+- **Date:** {{ context.date | default("2026-01-01") }}
+
+## Context
+
+{{ context.context | default("Background information and problem statement.") }}
+
+## Goals
+
+{% if context.goals %}
+{% for goal in context.goals %}
+- {{ goal }}
+{% endfor %}
+{% else %}
+- Goal 1
+- Goal 2
+{% endif %}
+
+## Design
+
+{{ context.design | default("Detailed design description.") }}
+
+### Data Model
+
+```python
+# Data model definitions
+```
+
+### API Endpoints
+
+| Method | Path | Description |
+|--------|------|-------------|
+| GET | `/api/resource` | List resources |
+
+## Implementation Plan
+
+{{ context.implementation_plan | default("Phased implementation approach.") }}
+
+## Testing Strategy
+
+{{ context.testing | default("How will this be tested?") }}

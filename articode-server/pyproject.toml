@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "articode-server"
+version = "1.0.0"
+description = "AI Technical Writing Assistant - Python Sidecar"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "pydantic>=2",
+    "pydantic-settings>=2",
+    "litellm>=1.60",
+    "instructor>=1.7",
+    "tree-sitter>=0.24",
+    "chromadb>=0.6",
+    "sentence-transformers>=3.4",
+    "dspy>=2.6",
+    "jinja2>=3.1",
+    "httpx>=0.28",
+    "aiosqlite>=0.20",
+    "pyyaml>=6.0",
+]
+
+[tool.hatch.envs.default]
+dependencies = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.28",
+    "ruff>=0.8",
+    "mypy>=1.13",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = false

@@ -1,0 +1,47 @@
+# {{ context.project | default("Project Name") }}
+
+{% if context.description %}
+{{ context.description }}
+{% endif %}
+
+## Overview
+
+{{ context.overview | default("Brief description of the project and what it does.") }}
+
+## Features
+
+{% if context.features %}
+{% for feature in context.features %}
+- **{{ feature }}**
+{% endfor %}
+{% else %}
+- Feature one
+- Feature two
+- Feature three
+{% endif %}
+
+## Installation
+
+```bash
+# Installation instructions
+```
+
+## Usage
+
+```python
+# Usage example
+```
+
+## API
+
+### `main()`
+
+Description of the main API.
+
+## Contributing
+
+Contributions are welcome! Please open an issue or PR.
+
+## License
+
+MIT

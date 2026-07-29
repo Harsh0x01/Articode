@@ -1,0 +1,55 @@
+# {{ context.api_name | default("API Name") }} Documentation
+
+## Overview
+
+{{ context.overview | default("Brief description of the API.") }}
+
+## Authentication
+
+{{ context.authentication | default("Describe how to authenticate.") }}
+
+## Endpoints
+
+{% if context.endpoints %}
+{% for endpoint in context.endpoints %}
+### {{ endpoint.method | default("GET") }} `{{ endpoint.path | default("/api/resource") }}`
+
+{{ endpoint.description | default("Description of this endpoint.") }}
+
+**Parameters:**
+{% if endpoint.params %}
+{% for param in endpoint.params %}
+- `{{ param.name }}` ({{ param.type | default("string") }}) — {{ param.description }}
+{% endfor %}
+{% else %}
+- No parameters
+{% endif %}
+
+**Response:**
+```json
+{{ endpoint.response | default('{"status": "ok"}') }}
+```
+{% endfor %}
+{% else %}
+### GET `/api/resource`
+
+Description of the resource endpoint.
+
+**Response:**
+```json
+{"data": []}
+```
+{% endif %}
+
+## Errors
+
+| Code | Description |
+|------|-------------|
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+## Rate Limiting
+
+{{ context.rate_limiting | default("Describe rate limits.") }}

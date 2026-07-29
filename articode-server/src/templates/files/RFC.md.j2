@@ -1,0 +1,37 @@
+# RFC: {{ context.title | default("Untitled RFC") }}
+
+- **Status:** Draft
+- **Author:** {{ context.author | default("Unknown") }}
+- **Date:** {{ context.date | default("2026-01-01") }}
+
+## Motivation
+
+{{ context.motivation | default("Why is this change needed? What problem does it solve?") }}
+
+## Proposal
+
+{{ context.proposal | default("Detailed description of the proposed change.") }}
+
+## Design
+
+### Architecture
+
+{{ context.design | default("How will this be implemented?") }}
+
+### API Changes
+
+```python
+# Example API usage
+```
+
+## Alternatives Considered
+
+{{ context.alternatives | default("What other approaches were considered and why were they rejected?") }}
+
+## Drawbacks
+
+{{ context.drawbacks | default("What are the downsides or tradeoffs?") }}
+
+## Implementation Plan
+
+{{ context.implementation_plan | default("Steps to implement this RFC.") }}

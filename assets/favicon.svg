@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12D6E8"/>
+      <stop offset="100%" stop-color="#08C6A1"/>
+    </linearGradient>
+  </defs>
+  <text x="16" y="24" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="0">
+    <tspan fill="#4B3FA8">A</tspan><tspan fill="url(#codeGrad)">c</tspan>
+  </text>
+</svg>
